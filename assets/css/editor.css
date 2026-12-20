@@ -1,0 +1,23 @@
+.vb-mb__list{margin:0 0 12px}
+.vb-mb__row{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #f0f0f1;margin:0}
+.vb-mb__row:last-child{border-bottom:0}
+.vb-mb__flag{font-size:16px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.vb-mb__name{flex:1;font-weight:500}
+.vb-mb__badge{font-size:11px;line-height:18px;padding:0 8px;border-radius:999px;background:#f0f0f1;color:#50575e;white-space:nowrap}
+.vb-mb__badge--translated{background:#e7f6ec;color:#0a6b2c}
+.vb-mb__badge--outdated{background:#fcf3e0;color:#8a5a00}
+.vb-mb__badge--failed{background:#fcebea;color:#b32d2e}
+.vb-mb__badge--queued,.vb-mb__badge--processing{background:#eef0fd;color:#3940c2}
+.vb-mb__badge--processing{animation:vb-mb-pulse 1.2s ease-in-out infinite}
+.vb-mb__edit{font-size:12px;text-decoration:none}
+.vb-mb__translate{width:100%;justify-content:center}
+.vb-mb__translate.is-busy{opacity:.7}
+.vb-mb__msg{margin:8px 0 0;color:#646970;font-size:12px}
+.vb-mb__msg:empty{display:none}
+.vb-mb__hint{color:#646970;font-size:12px;margin:0 0 8px}
+@keyframes vb-mb-pulse{50%{opacity:.55}}
+.column-vernabridge{width:9em}
+.vb-col{display:inline-flex;flex-wrap:wrap;gap:3px}
+.vb-col__dot{font-size:10px;font-weight:600;letter-spacing:.02em;line-height:18px;padding:0 5px;border-radius:4px;background:#f0f0f1;color:#8c8f94}
+.vb-col__dot--translated{background:#e7f6ec;color:#0a6b2c}
+.vb-col__dot--outdated{background:#fcf3e0;color:#8a5a00}
